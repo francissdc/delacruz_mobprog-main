@@ -4,6 +4,7 @@ import 'package:delacruz_mobprog/screens/notification_screen.dart';
 import 'package:delacruz_mobprog/constants.dart';
 import 'package:delacruz_mobprog/screens/newsfeed_screen.dart';
 import 'package:delacruz_mobprog/widgets/custom_text.dart';
+import 'package:delacruz_mobprog/screens/profile_screen.dart';
 
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});
@@ -19,7 +20,7 @@ class _HomeScreenState extends State<HomeScreen> {
   final List<String> _titles = const [
     'alright alright alright',
     'Notifications',
-    'Profile',
+    'Reach me Baby!!!!',
   ];
 
   @override
@@ -48,7 +49,7 @@ class _HomeScreenState extends State<HomeScreen> {
         children: const <Widget>[
           NewsfeedScreen(),
           NotificationScreen(),
-          Center(child: Text('Profile')),
+          ProfileScreen(),
         ],
         onPageChanged: (page) {
           setState(() {

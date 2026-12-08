@@ -1,11 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+
 import '../constants.dart';
-import 'action_button.dart';
 import 'custom_text.dart';
-import 'post_image.dart';
-
-
 
 class NewsfeedCard extends StatelessWidget {
   final String userName;
